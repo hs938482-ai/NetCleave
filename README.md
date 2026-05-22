@@ -1,7 +1,7 @@
 # NetCleave
 
 <p align="justify">
-NetCleave is a retrainable method for predicting C-terminal peptide processing of MHC-I and MHC-II pathways.
+NetCleave is a retrainable method for predicting C-terminal peptide processing of MHC-I and MHC-II pathways
 </p>
 
 <p align="center">
